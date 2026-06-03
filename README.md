@@ -37,7 +37,7 @@ Graduation Thesis/
 │   ├── dataset_preparation.md
 │   ├── environment_setup.md
 │   ├── experiment_records.md
-│   └── thesis_outline.md
+│   └── thesis_structure.md
 ├── src/
 │   ├── check_dataset.py
 │   ├── evaluate.py
