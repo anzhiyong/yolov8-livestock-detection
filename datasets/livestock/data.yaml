@@ -1,0 +1,11 @@
+path: /Users/an/Documents/VSCode/Graduation Thesis/datasets/livestock
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: cow
+  1: sheep
+  2: horse
+  3: pig
+  4: chicken

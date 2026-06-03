@@ -1,0 +1,36 @@
+# macOS and IDE files
+.DS_Store
+.idea/
+
+# Python cache and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Dataset files are reproducible from the preparation scripts.
+# Keep dataset metadata such as datasets/livestock/data.yaml under Git.
+datasets/raw/
+datasets/livestock/.DS_Store
+datasets/livestock/images/
+datasets/livestock/labels/
+
+# YOLO/Ultralytics generated artifacts
+runs/
+*.pt
+weights/*.pt
+weights/*.onnx
+weights/*.engine
+
+# Rendered previews and temporary document artifacts
+outputs/**/rendered/
+outputs/**/*.png
+outputs/**/*.pdf
+
+# Logs and temporary files
+*.log
+*.tmp
