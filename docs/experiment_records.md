@@ -126,3 +126,62 @@ mAP50-95: 0.7183
 ```text
 runs/predict/yolov8n_livestock2_test_images
 ```
+
+### YOLOv8n 正式训练
+
+- 日期：2026-06-04
+- 模型：`yolov8n.pt`
+- 训练轮数：50
+- 图片尺寸：640
+- batch size：8
+- 设备：MPS
+- 训练输出目录：`runs/detect/yolov8n_livestock_50`
+- 最佳权重：`runs/detect/yolov8n_livestock_50/weights/best.pt`
+
+验证集评估结果：
+
+| 类别 | Images | Instances | Precision | Recall | mAP50 | mAP50-95 |
+|---|---:|---:|---:|---:|---:|---:|
+| all | 1270 | 4243 | 0.932 | 0.903 | 0.942 | 0.824 |
+| cow | 474 | 663 | 0.976 | 0.967 | 0.983 | 0.935 |
+| sheep | 275 | 1097 | 0.857 | 0.707 | 0.833 | 0.643 |
+| horse | 103 | 110 | 0.996 | 0.936 | 0.953 | 0.877 |
+| pig | 342 | 2141 | 0.972 | 0.967 | 0.989 | 0.874 |
+| chicken | 75 | 232 | 0.860 | 0.940 | 0.950 | 0.790 |
+
+验证集汇总指标：
+
+```text
+precision: 0.9321
+recall: 0.9033
+mAP50: 0.9416
+mAP50-95: 0.8237
+inference speed: 5.0 ms/image
+```
+
+测试集评估结果：
+
+| 类别 | Images | Instances | Precision | Recall | mAP50 | mAP50-95 |
+|---|---:|---:|---:|---:|---:|---:|
+| all | 546 | 1962 | 0.941 | 0.925 | 0.957 | 0.850 |
+| cow | 139 | 224 | 0.950 | 0.940 | 0.982 | 0.885 |
+| sheep | 162 | 514 | 0.864 | 0.792 | 0.868 | 0.692 |
+| horse | 45 | 47 | 0.992 | 0.957 | 0.961 | 0.898 |
+| pig | 160 | 1082 | 0.969 | 0.977 | 0.993 | 0.871 |
+| chicken | 38 | 95 | 0.928 | 0.958 | 0.981 | 0.903 |
+
+测试集汇总指标：
+
+```text
+precision: 0.9407
+recall: 0.9248
+mAP50: 0.9569
+mAP50-95: 0.8497
+inference speed: 5.7 ms/image
+```
+
+测试集评估输出目录：
+
+```text
+runs/evaluate/yolov8n_livestock_50_test
+```
